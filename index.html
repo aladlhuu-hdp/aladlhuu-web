@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Al Adlhu Sodri Niwrad — Portfolio</title>
+  <meta
+    name="description"
+    content="Al Adlhu Sodri Niwrad — Informatics Engineering Student at UMRAH, exploring software development, product thinking, and more."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Navigation Bar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#thoughts" class="nav-link">Thoughts</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="https://github.com/aladlhuu-hdp"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-icon"
+          aria-label="GitHub"
+        >
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+            <path
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+            />
+          </svg>
+        </a>
+        <a
+          href="https://www.linkedin.com/in/aladlhuu"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-icon"
+          aria-label="LinkedIn"
+        >
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true">
+            <path
+              d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"
+            />
+          </svg>
+        </a>
+        <a href="#contact" class="btn-nav-contact">
+          Contact <span aria-hidden="true">&rarr;</span>
+        </a>
+
+        <button
+          class="mobile-menu-btn"
+          id="mobileMenuBtn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about" class="mobile-nav-link">About</a>
+      <a href="#projects" class="mobile-nav-link">Projects</a>
+      <a href="#experience" class="mobile-nav-link">Experience</a>
+      <a href="#thoughts" class="mobile-nav-link">Thoughts</a>
+      <a href="#contact" class="mobile-nav-link">Contact</a>
+    </div>
+  </header>
+
+  <!-- Main Framed Container (Vertical Guide Lines) -->
+  <main class="page-frame container">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <canvas class="hero-pixel-canvas" id="heroPixelCanvas" aria-hidden="true"></canvas>
+      <div class="hero-content">
+        <p class="hero-greeting">Hi, I&rsquo;m</p>
+        <h1 class="hero-name">Al Adlhu Sodri Niwrad</h1>
+        <p class="hero-tagline">Technology is a tool. Solving the problem is the goal.</p>
+        <p class="hero-subtitle">
+          Informatics Engineering Student at UMRAH, exploring software<br class="desktop-br" />
+          development, product thinking, and more.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            Explore My Work <span aria-hidden="true">&rarr;</span>
+          </a>
+          <a href="#contact" class="btn btn-dashed">
+            <span class="btn-icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+            </span>
+            Get in Touch
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+      <div class="about-grid">
+        <div class="about-left">
+          <span class="about-label">ABOUT</span>
+          <h2 class="about-headline">Building thoughtful software with clarity and purpose.</h2>
+          <div class="about-text">
+            <p>
+              I&rsquo;m an Informatics Engineering student at Universitas Maritim Raja Ali Haji
+              (UMRAH), interested in building digital products that solve meaningful problems through
+              technology.
+            </p>
+            <p>
+              My interests sit at the intersection of software engineering and product thinking. I
+              enjoy understanding user needs, exploring problems, designing practical solutions, and
+              turning ideas into functional digital experiences.
+            </p>
+          </div>
+          <a href="#experience" class="about-more-link">
+            More About Me <span aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+
+        <aside class="about-panel" aria-label="Developer Profile">
+          <div class="about-panel-header">
+            <span class="panel-filename">aladlhu.config.ts</span>
+            <span class="panel-badge">UMRAH &middot; Informatics</span>
+          </div>
+
+          <div class="about-panel-body">
+            <div class="panel-group">
+              <span class="panel-label">Focus</span>
+              <p class="panel-value">
+                Software Engineering, Full-Stack Development, UI/UX, Product Thinking.
+              </p>
+            </div>
+
+            <div class="panel-group">
+              <span class="panel-label">Education</span>
+              <p class="panel-value">
+                Informatics Engineering, Universitas Maritim Raja Ali Haji (UMRAH).
+              </p>
+            </div>
+
+            <div class="panel-group">
+              <span class="panel-label">Technologies</span>
+              <div class="panel-tech-list">
+                <span>JavaScript</span>
+                <span>TypeScript</span>
+                <span>PHP</span>
+                <span>React</span>
+                <span>Next.js</span>
+                <span>Laravel</span>
+                <span>Tailwind CSS</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-panel-code" aria-hidden="true">
+            <code><span class="code-key">const</span> approach = [<span class="code-str">"engineering"</span>, <span class="code-str">"product"</span>];</code>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="section-header">
+        <span class="section-label">Projects</span>
+        <h2 class="section-title">Selected work, collaborations &amp; experiments.</h2>
+      </div>
+      <div class="projects-grid">
+        <a
+          href="https://github.com/aladlhuu-hdp/Roveey-Learn"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="project-card"
+        >
+          <div class="project-meta">
+            <span class="project-year">2026</span>
+            <span class="project-tag">Creator</span>
+          </div>
+          <h3 class="project-title">
+            Roveey Learn <span class="project-arrow" aria-hidden="true">&#8599;</span>
+          </h3>
+          <p class="project-desc">
+            A learning application built with Dart focused on delivering structured educational
+            experiences on mobile and cross-platform devices.
+          </p>
+          <div class="project-tech">
+            <span>Dart</span>
+            <span>Mobile App</span>
+          </div>
+        </a>
+
+        <a
+          href="https://github.com/aladlhuu-hdp/tuah-kopi-pos"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="project-card"
+        >
+          <div class="project-meta">
+            <span class="project-year">2026</span>
+            <span class="project-tag">Creator</span>
+          </div>
+          <h3 class="project-title">
+            Tuah Kopi POS <span class="project-arrow" aria-hidden="true">&#8599;</span>
+          </h3>
+          <p class="project-desc">
+            A web-based Point of Sale application designed to streamline order processing and
+            daily cashier operations for Tuah Kopi.
+          </p>
+          <div class="project-tech">
+            <span>HTML</span>
+            <span>Web App</span>
+            <span>POS</span>
+          </div>
+        </a>
+
+        <a
+          href="https://github.com/aladlhuu-hdp/hacienda-dns-performance"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="project-card"
+        >
+          <div class="project-meta">
+            <span class="project-year">2026</span>
+            <span class="project-tag">Collaborator</span>
+          </div>
+          <h3 class="project-title">
+            Hacienda DNS Performance <span class="project-arrow" aria-hidden="true">&#8599;</span>
+          </h3>
+          <p class="project-desc">
+            Comparative analysis of Google, Cloudflare, and default ISP DNS resolution times using
+            Python, probability, and statistical measurement.
+          </p>
+          <div class="project-tech">
+            <span>Python</span>
+            <span>Statistics</span>
+            <span>Networking</span>
+          </div>
+        </a>
+
+        <a
+          href="https://github.com/aladlhuu-hdp/Development-SIPERAK"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="project-card"
+        >
+          <div class="project-meta">
+            <span class="project-year">2026</span>
+            <span class="project-tag">Frontend Contributor</span>
+          </div>
+          <h3 class="project-title">
+            Development SIPERAK <span class="project-arrow" aria-hidden="true">&#8599;</span>
+          </h3>
+          <p class="project-desc">
+            Contributed to the frontend development of the SIPERAK information system, focusing on
+            clean user interfaces and responsive layouts.
+          </p>
+          <div class="project-tech">
+            <span>Frontend</span>
+            <span>Web UI</span>
+          </div>
+        </a>
+
+        <a
+          href="https://github.com/aladlhuu-hdp/Web-Navigation-Playground"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="project-card"
+        >
+          <div class="project-meta">
+            <span class="project-year">2026</span>
+            <span class="project-tag">Course Project</span>
+          </div>
+          <h3 class="project-title">
+            Web Navigation Playground <span class="project-arrow" aria-hidden="true">&#8599;</span>
+          </h3>
+          <p class="project-desc">
+            Web Design course project exploring interactive website navigation patterns built with
+            HTML, CSS Flexbox, and JavaScript.
+          </p>
+          <div class="project-tech">
+            <span>HTML</span>
+            <span>CSS Flexbox</span>
+            <span>JavaScript</span>
+          </div>
+        </a>
+
+        <a
+          href="https://github.com/MasApis/motocare"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="project-card"
+        >
+          <div class="project-meta">
+            <span class="project-year">2026</span>
+            <span class="project-tag">Project Manager</span>
+          </div>
+          <h3 class="project-title">
+            Motocare <span class="project-arrow" aria-hidden="true">&#8599;</span>
+          </h3>
+          <p class="project-desc">
+            Collaborated as Project Manager on an automatic motorcycle health tracker monitoring oil
+            life, V-belt condition, service history, and reminders.
+          </p>
+          <div class="project-tech">
+            <span>Dart</span>
+            <span>Project Management</span>
+          </div>
+        </a>
+
+        <a
+          href="https://github.com/AkbarLingga/HDP-Express"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="project-card"
+        >
+          <div class="project-meta">
+            <span class="project-year">2026</span>
+            <span class="project-tag">Frontend</span>
+          </div>
+          <h3 class="project-title">
+            HDP Express <span class="project-arrow" aria-hidden="true">&#8599;</span>
+          </h3>
+          <p class="project-desc">
+            Served as Frontend Developer for HDP Express, building intuitive user-facing views and
+            integrating them with the Python backend.
+          </p>
+          <div class="project-tech">
+            <span>Frontend</span>
+            <span>Python</span>
+          </div>
+        </a>
+
+        <article class="project-card">
+          <div class="project-meta">
+            <span class="project-year">2026</span>
+            <span class="project-tag">In Development</span>
+          </div>
+          <h3 class="project-title">Orvexa &mdash; Early-stage Product Initiative</h3>
+          <p class="project-desc">
+            An early-stage digital product initiative focused on simplifying organizational
+            management for university student organizations. Currently exploring product vision,
+            business requirements, system architecture, and user workflows.
+          </p>
+          <div class="project-focus">
+            <span class="project-focus-label">Current Focus</span>
+            <ul>
+              <li>Product Vision &amp; Strategy</li>
+              <li>Requirements Analysis</li>
+              <li>Business Process Exploration</li>
+              <li>System Design</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience">
+      <div class="section-header">
+        <span class="section-label">Experience</span>
+        <h2 class="section-title">Leadership, community &amp; technical journey.</h2>
+      </div>
+
+      <div class="exp-mosaic">
+        <!-- Row 1 -->
+        <article class="exp-cell exp-card">
+          <div class="exp-card-top">
+            <span class="exp-category">Leadership &amp; Organization</span>
+            <h3 class="exp-role">Ketua Umum &mdash; HMTI UMRAH</h3>
+          </div>
+          <ul class="exp-bullets">
+            <li>Led organizational operations and strategic initiatives.</li>
+            <li>Coordinated departments and organizational programs.</li>
+            <li>Developed internal collaboration and member engagement.</li>
+            <li>Directed organizational evaluation and leadership transition.</li>
+          </ul>
+          <p class="exp-meta">2026 &middot; Universitas Maritim Raja Ali Haji</p>
+        </article>
+
+        <div class="exp-cell exp-spacer" aria-hidden="true"></div>
+
+        <article class="exp-cell exp-card">
+          <div class="exp-card-top">
+            <span class="exp-category">Community Building</span>
+            <h3 class="exp-role">Community Initiator &mdash; Hacienda Del Part</h3>
+          </div>
+          <ul class="exp-bullets">
+            <li>Contributing to the development of an independent technology community.</li>
+            <li>Encouraging collaboration, knowledge sharing, and skill development.</li>
+            <li>Building an environment for learning and personal growth.</li>
+          </ul>
+          <p class="exp-meta">2026 &middot; Independent Community</p>
+        </article>
+
+        <!-- Row 2 -->
+        <div class="exp-cell exp-spacer exp-spacer--alt" aria-hidden="true"></div>
+
+        <article class="exp-cell exp-card">
+          <div class="exp-card-top">
+            <span class="exp-category">Technical &amp; Product Development</span>
+            <h3 class="exp-role">Flutter Developer &mdash; RooveyLearn</h3>
+          </div>
+          <ul class="exp-bullets">
+            <li>Contributing to mobile application development.</li>
+            <li>Working with Flutter and Supabase integration.</li>
+            <li>Exploring application security, defect resolution, and code quality.</li>
+          </ul>
+          <p class="exp-meta">2026 &middot; Mobile Application Development</p>
+        </article>
+
+        <div class="exp-cell exp-spacer" aria-hidden="true"></div>
+
+        <!-- Row 3 -->
+        <article class="exp-cell exp-card">
+          <div class="exp-card-top">
+            <span class="exp-category">Technical &amp; Product Development</span>
+            <h3 class="exp-role">Product Exploration &mdash; Orvexa</h3>
+          </div>
+          <ul class="exp-bullets">
+            <li>Exploring digital solutions for student organization management.</li>
+            <li>Developing product vision and strategy.</li>
+            <li>Identifying organizational workflows and system requirements.</li>
+          </ul>
+          <p class="exp-meta">2026 &middot; Independent Product Initiative</p>
+        </article>
+
+        <div class="exp-cell exp-spacer" aria-hidden="true"></div>
+        <div class="exp-cell exp-spacer exp-spacer--alt" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- Thoughts Section -->
+    <section class="section thoughts-section" id="thoughts">
+      <div class="thoughts-header">
+        <span class="thoughts-label">THOUGHTS</span>
+        <h2 class="thoughts-headline">Notes on technology, products &amp; everything in between.</h2>
+        <p class="thoughts-desc">
+          A collection of thoughts, lessons, and perspectives on building software, understanding
+          products, and navigating the technology landscape.
+        </p>
+      </div>
+
+      <div class="thoughts-list" id="thoughtsList" role="list"></div>
+
+      <div class="thoughts-footer">
+        <button type="button" class="thoughts-view-all" id="viewAllThoughtsBtn">
+          View all thoughts <span aria-hidden="true">&rarr;</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Thought Reader Modal -->
+    <div class="thought-modal" id="thoughtModal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="thoughtModalTitle">
+      <div class="thought-modal-backdrop" id="thoughtModalBackdrop"></div>
+      <article class="thought-modal-dialog">
+        <div class="thought-modal-top">
+          <span class="thought-modal-meta" id="thoughtModalMeta"></span>
+          <button type="button" class="thought-modal-close" id="thoughtModalClose" aria-label="Close article">
+            &times;
+          </button>
+        </div>
+        <h3 class="thought-modal-title" id="thoughtModalTitle"></h3>
+        <div class="thought-modal-body" id="thoughtModalBody"></div>
+      </article>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="section section-contact" id="contact">
+      <div class="contact-layout">
+        <div class="contact-box">
+          <span class="section-label">Contact</span>
+          <h2 class="section-title">Let&rsquo;s build something meaningful.</h2>
+          <p class="contact-desc">
+            Have a project idea, collaboration, or just want to say hello? Feel free to reach out
+            directly via email or send a quick message below.
+          </p>
+
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <input type="text" name="name" placeholder="Your name" required />
+              <input type="email" name="email" placeholder="Your email" required />
+            </div>
+            <textarea name="message" rows="4" placeholder="Tell me about your project or idea..." required></textarea>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">
+                Send Message <span aria-hidden="true">&rarr;</span>
+              </button>
+              <button type="button" class="btn btn-dashed" id="copyEmailBtn">
+                Copy Email
+              </button>
+            </div>
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <aside class="contact-channels" aria-label="Direct Contact and Community">
+          <div class="channel-group">
+            <span class="channel-heading">Direct Contact</span>
+            <a href="mailto:aladlhuu@gmail.com" class="channel-item">
+              <span class="channel-label">Email</span>
+              <span class="channel-value">aladlhuu@gmail.com <span aria-hidden="true">&rarr;</span></span>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/aladlhuu"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="channel-item"
+            >
+              <span class="channel-label">LinkedIn</span>
+              <span class="channel-value">linkedin.com/in/aladlhuu <span aria-hidden="true">&#8599;</span></span>
+            </a>
+            <a
+              href="https://www.instagram.com/aladlhuu"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="channel-item"
+            >
+              <span class="channel-label">Instagram</span>
+              <span class="channel-value">@aladlhuu <span aria-hidden="true">&#8599;</span></span>
+            </a>
+          </div>
+
+          <div class="channel-group">
+            <span class="channel-heading">Join Community</span>
+            <a
+              href="https://www.instagram.com/hdp.labs"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="channel-item channel-item--community"
+            >
+              <span class="channel-label">Instagram &middot; Hacienda Del Part</span>
+              <span class="channel-value">@hdp.labs <span aria-hidden="true">&#8599;</span></span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Personal Philosophy / Quote Section -->
+    <section class="quote-section" id="philosophy" aria-label="Personal Philosophy">
+      <div class="quote-container">
+        <span class="quote-label">A PERSONAL NOTE</span>
+        <blockquote class="quote-text">
+          &ldquo;Perhaps the best things in life are not found by rushing, but by
+          <span class="quote-highlight">staying through the uncertainty</span>.&rdquo;
+        </blockquote>
+        <p class="quote-attribution">&mdash; Al Adlhu</p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer" id="footer">
+      <div class="footer-grid">
+        <!-- Column 1: Personal Identity -->
+        <div class="footer-col footer-brand-col">
+          <a href="#top" class="footer-brand">Al Adlhu</a>
+          <p class="footer-tagline">Building thoughtful software with clarity and purpose.</p>
+          <div class="footer-socials" aria-label="Social Links">
+            <a
+              href="https://github.com/aladlhuu-hdp"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer-social-link"
+              aria-label="GitHub"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                />
+              </svg>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/aladlhuu"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer-social-link"
+              aria-label="LinkedIn"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"
+                />
+              </svg>
+            </a>
+            <a
+              href="https://www.instagram.com/aladlhuu"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer-social-link"
+              aria-label="Instagram"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+            </a>
+            <a
+              href="mailto:aladlhuu@gmail.com"
+              class="footer-social-link"
+              aria-label="Email"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Column 2: Navigation -->
+        <nav class="footer-col" aria-label="Footer Navigation">
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-list">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#thoughts">Thoughts</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Column 3: Selected Projects -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Selected Projects</h3>
+          <ul class="footer-list">
+            <li>
+              <a
+                href="https://github.com/aladlhuu-hdp/Roveey-Learn"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                RooveyLearn
+              </a>
+            </li>
+            <li><a href="#projects">Orvexa</a></li>
+            <li><span class="footer-text-item">DevSquad</span></li>
+            <li>
+              <a
+                href="https://www.instagram.com/hdp.labs"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Hacienda Del Part
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Connect -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Connect</h3>
+          <ul class="footer-list">
+            <li>
+              <a
+                href="https://github.com/aladlhuu-hdp"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.linkedin.com/in/aladlhuu"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                LinkedIn
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.instagram.com/aladlhuu"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Instagram
+              </a>
+            </li>
+            <li>
+              <a href="mailto:aladlhuu@gmail.com">Email</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Al Adlhu Sodri Niwrad. All rights reserved.</p>
+        <p class="footer-love">Made with perseverance and a love that never fades.</p>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
